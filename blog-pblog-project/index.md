@@ -56,7 +56,7 @@ build()
 
 ### 与主流静态站点生成器的对比
 
-| 特性           | 你的自定义 Jinja2 方案                                   | 主流静态生成器 (如 Hugo, Jekyll)                 |
+| 特性           | 自定义 Jinja2 方案                                       | 主流静态生成器 (如 Hugo, Jekyll)                 |
 | :------------- | :------------------------------------------------------- | :----------------------------------------------- |
 | **模板引擎**   | Jinja2 (Python 系)                                       | Hugo: Go Templates, Jekyll: Liquid (Ruby 系)     |
 | **灵活性**     | **极高**，所有逻辑自己控制，可以轻松添加任何自定义功能。 | **中等**，受限于生成器本身的设计和插件生态。     |
@@ -86,32 +86,6 @@ draft: false
 ---
 ```
 
-<!-- 当然，GitHub的一些markdown标准我不是很有时间和能力去实现，可以直接用html来写：
-<div style="border-left:4px solid #0969da;background:#ddf4ff;padding:8px 12px;margin:8px 0"><div style="color:#0969da;font-weight:bold">NOTE</div><div>一般信息示例</div></div>
-
-<div style="border-left:4px solid #1a7f37;background:#dafbe1;padding:8px 12px;margin:8px 0"><div style="color:#1a7f37;font-weight:bold">TIP</div><div>提示信息示例</div></div>
-
-<div style="border-left:4px solid #8250df;background:#fbefff;padding:8px 12px;margin:8px 0"><div style="color:#8250df;font-weight:bold">IMPORTANT</div><div>重要信息示例</div></div>
-
-<div style="border-left:4px solid #9a6700;background:#fff8c5;padding:8px 12px;margin:8px 0"><div style="color:#9a6700;font-weight:bold">WARNING</div><div>警告信息示例</div></div>
-
-<div style="border-left:4px solid #cf222e;background:#ffebe9;padding:8px 12px;margin:8px 0"><div style="color:#cf222e;font-weight:bold">CAUTION</div><div>危险警告示例</div></div>
-
-```html
-<div style="border-left:4px solid #0969da;background:#ddf4ff;padding:8px 12px;margin:8px 0"><div style="color:#0969da;font-weight:bold">NOTE</div><div>一般信息示例</div></div>
-
-<div style="border-left:4px solid #1a7f37;background:#dafbe1;padding:8px 12px;margin:8px 0"><div style="color:#1a7f37;font-weight:bold">TIP</div><div>提示信息示例</div></div>
-
-<div style="border-left:4px solid #8250df;background:#fbefff;padding:8px 12px;margin:8px 0"><div style="color:#8250df;font-weight:bold">IMPORTANT</div><div>重要信息示例</div></div>
-
-<div style="border-left:4px solid #9a6700;background:#fff8c5;padding:8px 12px;margin:8px 0"><div style="color:#9a6700;font-weight:bold">WARNING</div><div>警告信息示例</div></div>
-
-<div style="border-left:4px solid #cf222e;background:#ffebe9;padding:8px 12px;margin:8px 0"><div style="color:#cf222e;font-weight:bold">CAUTION</div><div>危险警告示例</div></div>
-
-``` -->
-
-基本的大概就这样了。
-
 ## 未来计划
 
 如果GitHub对中国区的限制降低，我那被标记的账户就可以恢复，然后就可以用Cloudflare或者Netlify的自动部署，而不是像现在这样拖动文件。至于为什么不重新申请一个，没有必要，如果又给我标记了呢。或者哪天认证成功了就可以了。
@@ -125,3 +99,8 @@ draft: false
 消极这一块儿。
 
 该打原神了。
+
+> [!NOTE]
+> 2026-12-08
+>
+> 不可能有商业价值的，开源项目多如繁星！

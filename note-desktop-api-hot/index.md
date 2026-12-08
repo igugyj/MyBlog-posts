@@ -71,3 +71,7 @@ draft: false
 
 这是我的仓库链接：
 <https://github.com/igugyj/DailyAPI>
+
+## 2026-12-08
+
+我不是那么喜欢看热搜的人，这个项目我没怎么用了，也是渐渐的弃更了。

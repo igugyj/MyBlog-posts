@@ -89,4 +89,4 @@ owner告诉我调API是个不错的方式，我开始研究调用。
 
 以后简历上也可以写一个贡献者，展示一下自己的开源贡献，从此，吹牛都有了几分底气。
 
-<img src="assets/BreakApple.jpg" alt="BreakApple" style="width: 20%; height: auto;">
+![](assets/BreakApple.jpg)

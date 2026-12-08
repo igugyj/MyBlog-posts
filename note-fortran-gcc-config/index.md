@@ -66,12 +66,12 @@ draft: false
 
 ![](assets/image-7.png)
 
-![](image-8.png)
+![](assets/image-8.png)
 
-![](image-9.png)
+![](assets/image-9.png)
 然后等待安装完成，这个时候我们可以开一把（电脑不太行的）。
 
-![](image-10.png)
+![](assets/image-10.png)
 
 ### 配置镜像源（可选），可解决 Python 安装第三方库下载慢的问题
 
@@ -86,7 +86,7 @@ pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 
 终端显示了以下信息才算成功（Python安装成功+镜像源写入成功）
 
-![](image-11.png)
+![](assets/image-11.png)
 
 ## 安装vscode
 
@@ -94,7 +94,7 @@ pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 - 2、 选择路径
 - 3、 默认
 - 4、 可选项 （默认即可）
-  ![](image-12.png)
+  ![](assets/image-12.png)
 - 5、 点击安装并等待安装完成
 
 ## 安装gcc
@@ -117,19 +117,19 @@ pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 
 ### 运行vscode
 
-![](image-13.png)
+![](assets/image-13.png)
 
 ### 更改为中文
 
-![](image-14.png)
+![](assets/image-14.png)
 
 重启并应用更改
 
-![](image-15.png)
+![](assets/image-15.png)
 
 ### 安装插件
 
-![](image-16.png)
+![](assets/image-16.png)
 
 如果弹出一个弹窗，请 **无视风险继续安装**（笑）
 
@@ -137,7 +137,7 @@ pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 
 首先请打开一个文件夹，我这里打开的是桌面，然后创建一个以 .f90或 .f95结尾的文件
 
-![](image-17.png)
+![](assets/image-17.png)
 
 在文件中写入以下内容：
 
@@ -150,7 +150,7 @@ end program helloworld
 
 我们试着运行一下这段代码
 
-![](image-19.png)
+![](assets/image-19.png)
 
 在终端输入以下下命令：
 
@@ -170,7 +170,7 @@ gfortran helloworld.f90 -o helloworld
 
 可以看到在桌面出现了一个 a.exe 文件，这是 Fortran 编译器编译好的可执行程序
 
-![](image-20.png)
+![](assets/image-20.png)
 
 接着在终端输入以下命令：
 
@@ -182,17 +182,17 @@ gfortran helloworld.f90 -o helloworld
 
 执行：
 
-![](image-21.png)
+![](assets/image-21.png)
 
 ### 安装其他插件
 
 你的 vscode 可能会弹出以下内容，如果没有弹出这个通知，也没有关系。
 
-![](image-18.png)
+![](assets/image-18.png)
 
 -
 
-![](image-22.png)
+![](assets/image-22.png)
 
 点了 install，没有反应，请按照以下步骤操作：
 
@@ -204,7 +204,7 @@ win+R，cmd，enter
 pip install fortran-language-server
 ```
 
-![](image-23.png)
+![](assets/image-23.png)
 
 安装成功
 
@@ -212,42 +212,61 @@ pip install fortran-language-server
 
 可以看到这个插件已经给了我们配置方法
 
-![](image-26.png)
+![](assets/image-26.png)
 
 接下来，请跟着我的步骤走：
 
-![](image-24.png)
+![](assets/image-24.png)
 只需要打开这个 setting.json 文件就可以了，从哪里打开则无需在意
-![](image-25.png)
+![](assets/image-25.png)
 
 使用everything找到fortls.exe
 
-![](image-27.png)
+![](assets/image-27.png)
 复制程序路径，在setting.json写入（注意这里是你刚刚复制的路径）：
 
 ```java
 "fortran.fortls.path": "C:\\Users\\HelloWorld\\AppData\\Roaming\\Python\\Python313\\Scripts\\fortls.exe",
 ```
 
-![](image-28.png)
+![](assets/image-28.png)
 
-### 快速运行Fortran程序
+### 快速运行Fortran程序（不推荐）
 
 请参考我写的这篇文章
 
 <https://blog.csdn.net/qq_46603846/article/details/141974803>
 
+```python
+import os
+import time
+
+file = input("NAME=")
+print("开始构建……")
+os.system(f"gfortran -Wall {file}")
+print("构建完成！")
+time.sleep(2)
+print("运行结果：\n")
+os.system(r".\a")
+try:
+    os.remove(".\\a.exe")
+    print("\n已移除exe文件，运行结束")
+except FileNotFoundError:
+    print("\n运行过程中出现了错误，请检查！")
+    os.system("pause")
+```
+
 ### VScode运行Fortran补充（2024年12月26日）
 
 安装这个插件就可以直接运行了
 
-![](add.png)
+![](assets/add.png)
 
 至此，配置完成，有谬误请 **（1）在评论区反馈** 或者 **（2）私信我**。
 
 ~~希望我的成果配得上您的一个赞~~
 
-![](image-29.png)
+![](assets/image-29.png)
 
 > 壁纸：<https://steamcommunity.com/sharedfiles/filedetails/?id=3287715210>
 

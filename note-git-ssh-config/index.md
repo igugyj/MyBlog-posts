@@ -1,7 +1,7 @@
 ---
 title: Git的ssh密钥配置
 published: 2025-10-31
-description: "Git的ssh密钥配置记录"
+description: "以Gitee为例，Git的ssh密钥配置记录"
 image: "logo@2x.png"
 tags: ["Git", "ssh", "Gitee", "GitHub"]
 category: Note
@@ -48,86 +48,89 @@ fatal: unable to access 'https://gitee.com/user/repo/': The requested URL return
 
 ## Gitee
 
-### 🔑 方法一：使用个人访问令牌 (Personal Access Token)
+> [!NOTE]
+> 看清楚了，这里是Gitee，其他平台根据实际情况操作！
+
+### 方法一：使用个人访问令牌 (Personal Access Token)
 
 这种方式用令牌代替密码，是启用双因素认证后推荐的 HTTPS 认证方式。
 
 1. **生成令牌**
-    - 登录你的 Gitee 账户，进入 **设置** 。
-    - 找到并进入 **安全设置** 下的 **个人访问令牌** 页面。
-    - 点击 **生成新令牌** 。
-    - 为令牌起一个易于识别的名字（例如"我的电脑"），并设置合适的过期时间。
-    - 根据需求勾选权限范围，至少需要勾选 **`repo`** （仓库权限）。
-    - 生成后，**立即复制并妥善保存**令牌字符串，关闭页面后将无法再次查看。
+   - 登录你的 Gitee 账户，进入 **设置** 。
+   - 找到并进入 **安全设置** 下的 **个人访问令牌** 页面。
+   - 点击 **生成新令牌** 。
+   - 为令牌起一个易于识别的名字（例如"我的电脑"），并设置合适的过期时间。
+   - 根据需求勾选权限范围，至少需要勾选 **`repo`** （仓库权限）。
+   - 生成后，**立即复制并妥善保存**令牌字符串，关闭页面后将无法再次查看。
 
 2. **使用令牌推送代码**
-    - 当你再次执行 `git push` 时，会弹出认证窗口。
-    - **用户名**：填写你的 Gitee 用户名。
-    - **密码**：**此处不再输入账户密码，而是粘贴刚才生成的个人访问令牌**。
+   - 当你再次执行 `git push` 时，会弹出认证窗口。
+   - **用户名**：填写你的 Gitee 用户名。
+   - **密码**：**此处不再输入账户密码，而是粘贴刚才生成的个人访问令牌**。
 
 3. **（可选）配置凭证缓存**
-    为了避免每次推送都需输入令牌，可以让 Git 缓存你的凭证：
+   为了避免每次推送都需输入令牌，可以让 Git 缓存你的凭证：
 
-    ```bash
-    git config --global credential.helper store
-    ```
+   ```bash
+   git config --global credential.helper store
+   ```
 
-    此后，在第一次输入用户名和令牌后，Git 会将其缓存，后续操作就不再需要重复输入了。
+   此后，在第一次输入用户名和令牌后，Git 会将其缓存，后续操作就不再需要重复输入了。
 
-### 🔐 方法二：配置 SSH 密钥认证
+### 方法二：配置 SSH 密钥认证
 
 此方法通过生成一对非对称加密的密钥（公钥和私钥）来进行认证，更加安全便捷。
 
 1. **生成 SSH 密钥对**
-    打开终端（如 Git Bash），执行以下命令。注意将 `"your_email@example.com"` 替换为你自己的邮箱，它仅是密钥的标识。
+   打开终端（如 Git Bash），执行以下命令。注意将 `"your_email@example.com"` 替换为你自己的邮箱，它仅是密钥的标识。
 
-    ```bash
-    ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
-    ```
+   ```bash
+   ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+   ```
 
-    生成过程中，连续按三次回车键使用默认选项即可（包括不设置密码，当然为了安全你也可以设置）。
+   生成过程中，连续按三次回车键使用默认选项即可（包括不设置密码，当然为了安全你也可以设置）。
 
 2. **添加公钥到 Gitee**
-    - 使用以下命令查看并复制生成的公钥内容：
+   - 使用以下命令查看并复制生成的公钥内容：
 
-    ```bash
-    cat ~/.ssh/id_rsa.pub
-    ```
+   ```bash
+   cat ~/.ssh/id_rsa.pub
+   ```
 
-    <!-- >[!TIP]
-    >
-    >cmd无法使用这个命令，可以直接去打开文件复制内容。 -->
+   <!-- >[!TIP]
+   >
+   >cmd无法使用这个命令，可以直接去打开文件复制内容。 -->
 
-    <div style="border-left:4px solid #1a7f37;background:#dafbe1;padding:8px 12px;margin:8px 0"><div style="color:#1a7f37;font-weight:bold">TIP</div><div>cmd无法使用这个命令，可以直接去打开文件复制内容。</div></div>
-    - 登录 Gitee，进入 **设置** -> **SSH 公钥** 。
-    - 将刚才复制的公钥内容粘贴到"公钥"填写框中，并为这个公钥起一个标题。
-    - 点击"确定"。
+   <div style="border-left:4px solid #1a7f37;background:#dafbe1;padding:8px 12px;margin:8px 0"><div style="color:#1a7f37;font-weight:bold">TIP</div><div>cmd无法使用这个命令，可以直接去打开文件复制内容。</div></div>
+   - 登录 Gitee，进入 **设置** -> **SSH 公钥** 。
+   - 将刚才复制的公钥内容粘贴到"公钥"填写框中，并为这个公钥起一个标题。
+   - 点击"确定"。
 
 3. **测试连接**
-    在终端中执行以下命令，测试 SSH 密钥是否配置成功：
+   在终端中执行以下命令，测试 SSH 密钥是否配置成功：
 
-    ```bash
-    ssh -T git@gitee.com
-    ```
+   ```bash
+   ssh -T git@gitee.com
+   ```
 
-    如果看到类似 `Welcome to Gitee.com, YourUsername!` 的欢迎信息，说明配置成功。
+   如果看到类似 `Welcome to Gitee.com, YourUsername!` 的欢迎信息，说明配置成功。
 
 4. **修改远程仓库地址为 SSH 协议**
-    这是关键的一步。你需要进入你的项目目录，将远程仓库的 URL 从 HTTPS 格式修改为 SSH 格式。
-    - **查看当前远程地址：**
+   这是关键的一步。你需要进入你的项目目录，将远程仓库的 URL 从 HTTPS 格式修改为 SSH 格式。
+   - **查看当前远程地址：**
 
-    ```bash
-    git remote -v
-    ```
+   ```bash
+   git remote -v
+   ```
 
-    - **修改为 SSH 地址：**
+   - **修改为 SSH 地址：**
 
-    ```bash
-    git remote set-url origin git@gitee.com:Pfolg/IconChanger.git
-    ```
+   ```bash
+   git remote set-url origin git@gitee.com:Pfolg/IconChanger.git
+   ```
 
-    （请将 `Pfolg/IconChanger.git` 替换为你自己的仓库路径）。
-    - 修改完成后，再次尝试 `git push`，应该就可以成功推送了。
+   （请将 `Pfolg/IconChanger.git` 替换为你自己的仓库路径）。
+   - 修改完成后，再次尝试 `git push`，应该就可以成功推送了。
 
 ## 如何选择？
 

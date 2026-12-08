@@ -66,13 +66,20 @@ _然后基本配置就完成了。_
 
 ## 皮肤
 
+> [!NOTE]
+> 2026-12-08
+>
+> 不用自定义，我推荐那几个默认的皮肤，我自己现在在用`Google`
+
 你可以利用第一个链接设计自己的皮肤，虽然功能有限，但仍然可以实现自定义。
 
-```diff
-# 小狼毫配色在线设计：
-# [RIME 西米](https://fxliang.github.io/RimeSeeMe/)
-# [小狼毫配色详解](https://github.com/rime/weasel/wiki/定制小狼毫配色)
-```
+> [!NOTE]
+>
+> 小狼毫配色在线设计：
+>
+> [RIME 西米](https://fxliang.github.io/RimeSeeMe/)
+>
+> [小狼毫配色详解](https://github.com/rime/weasel/wiki/定制小狼毫配色)
 
 将右侧的“代码”复制，然后粘贴到`weasel.yaml`对应区域内：
 
@@ -96,9 +103,9 @@ _然后基本配置就完成了。_
 
 下载我已配置完成（模糊音、简单皮肤）的文件：
 
-文件：https://github.com/Pfolg/Pfolg_Source/tree/main/Rime
+文件：~~<https://github.com/Pfolg/Pfolg_Source/tree/main/Rime>~~
 
-工具：https://downgit.github.io/#/home
+工具：<https://downgit.github.io/#/home>
 
 当然，我倒是希望你们能自己会配置，大佬的话随意。
 
@@ -117,3 +124,7 @@ _然后基本配置就完成了。_
 > [rime/weasel - GitHub](https://github.com/rime/weasel)
 >
 > [iDvel/rime-ice - GitHub](https://github.com/iDvel/rime-ice)
+
+```
+
+```

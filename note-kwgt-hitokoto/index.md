@@ -35,7 +35,7 @@ $wg("https://v1.hitokoto.cn/?encode=text",raw)$
 意思是获取 API，不解析，这里可以直接获取到句子。
 
 然后再稍微雕琢一下：
-<img title="" src="assets/ebccf749c7a6a3d85cd89d416c5a60f6_720.jpg" alt="alt text" width="247">
+![](assets/ebccf749c7a6a3d85cd89d416c5a60f6_720.jpg)
 
 最后的外观：
-<img src="assets/32ec5eb1dc1ded2772d5c4bdbb754873_720.jpg" title="" alt="alt text" width="247">
+![](assets/32ec5eb1dc1ded2772d5c4bdbb754873_720.jpg)

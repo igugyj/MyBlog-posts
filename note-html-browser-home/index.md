@@ -114,6 +114,6 @@ Look——
 
 ### 2026-06-29 更新
 
-现在我在用自己写的首页插件，由于我没有钱&visa卡（能使用国外支付的银行卡），只在Firefox上用着，Edge/Chrome自用的话还得现编译。
+现在我在用自己写的首页插件，Firefox和Edge插件商店都上架了，Chrome可以在GitHub上下载。
 
 <https://github.com/igugyj/PTab>

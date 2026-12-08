@@ -8,6 +8,8 @@ category: SoftwareShare
 draft: false
 ---
 
+[这里下载题库](assets/code.zip)
+
 ## Anki
 
 ![ankiweb](assets/image.png)

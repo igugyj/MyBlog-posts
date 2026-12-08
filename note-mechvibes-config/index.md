@@ -1,12 +1,15 @@
 ---
 title: Mechvibes 配置
 published: 2026-10-13
-description: "如何给 Mechvibes 装音效包"
+description: "如何给旧版 Mechvibes 装音效包"
 image: "assets/image-1.png"
 tags: ["Mechvibes", "GitHub"]
 category: Note
 draft: false
 ---
+
+> [!NOTE]
+> 这是旧版的配置方式，Mechvibes 已经发布了Rust版本，这里的配置方式可能并不适用于新版。
 
 ## 前言
 

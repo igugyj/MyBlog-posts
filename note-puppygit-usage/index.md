@@ -72,4 +72,4 @@ Auto Sync Obsidian Vault
 PuppyGit + Tasker
 ```
 
-也许我可以用来同步我的rime词库也说不定呢？这波必须得把免费的薅秃！
+也许我可以用来同步我的rime词库也说不定呢？这波必须得把免费的薅秃！(感谢开源！)
