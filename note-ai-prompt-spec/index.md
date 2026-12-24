@@ -6,10 +6,10 @@ image: "assets/image.png"
 tags: ["AI", "Markdown"]
 category: Note
 draft: false
+author: "DeepSeek V4"
 ---
 
 > [!NOTE]
-> Author: DeepSeek V4
 >
 > Image by <a href="https://pixabay.com/users/compose_the_seen-55171888/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10213533">Samuel</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10213533">Pixabay</a>
 

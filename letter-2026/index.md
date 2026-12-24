@@ -6,6 +6,7 @@ image: ""
 tags: ["time", "growth", "letter"]
 category: To-Myself
 draft: false
+author: "DeepSeek V4.1 Flash 1214"
 ---
 
 <details style="margin: 1.5em 0; border: 1px solid var(--card-border); border-radius: 10px; background: var(--background); overflow: hidden;">
